@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data / outputs (keep repo light)
+data/transactions.csv
+reports/scored_test.csv
+
+# OS / editor
+.DS_Store
+.vscode/
