@@ -3,10 +3,11 @@
 __pycache__/
 *.pyc
 
-# Data / outputs (keep repo light)
+# Big generated data / outputs
 data/transactions.csv
 reports/scored_test.csv
 
 # OS / editor
 .DS_Store
 .vscode/
+
